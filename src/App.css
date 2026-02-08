@@ -1,0 +1,11 @@
+/* App-level styles */
+.resume-wrapper {
+  box-sizing: border-box;
+  padding-top: 0.5rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}

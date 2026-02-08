@@ -1,0 +1,86 @@
+/**
+ * Default resume data – pre-filled so user can edit and download their own.
+ */
+export const defaultResume = {
+  name: 'Sarthak Borade',
+  title: 'Software Developer',
+  devBadge: '</>',
+  stack: 'Frontend · Full-Stack · 3+ years · React · Next.js · TypeScript · JavaScript · Node.js · Tailwind CSS · Supabase',
+  contact: {
+    email: 'sarthakb009@gmail.com',
+    phone: '9619874115',
+    linkedin: 'https://www.linkedin.com/in/sarthak-borade/',
+    portfolio: 'https://dev-sarthak.netlify.app/',
+  },
+  summary: "Forward-thinking Software Developer with 3 years of experience building scalable web applications using React.js and Next.js. Strong in front-end performance optimization, clean and maintainable code, and delivering high-quality user experiences. Passionate about solving real-world problems through modern, user-centric web solutions.",
+  skills: [
+    { label: 'Languages:', text: 'JavaScript (ES6+), TypeScript, HTML5, CSS3' },
+    { label: 'Frontend:', text: 'React.js, Next.js, Redux, Tailwind CSS, Material UI, Bootstrap, GSAP' },
+    { label: 'Backend & APIs:', text: 'Node.js, Express.js, RESTful APIs, JWT, OAuth, ReCAPTCHA, EmailJS' },
+    { label: 'State & Data:', text: 'Redux Toolkit, React Query, Axios, React Hook Form' },
+    { label: 'Testing & Quality:', text: 'Jest, React Testing Library, ESLint, Prettier' },
+    { label: 'UI/UX:', text: 'Responsive Design, Figma-to-Code, WCAG Accessibility, Component-Driven Architecture' },
+    { label: 'DevOps:', text: 'Git, GitHub, GitHub Actions (CI/CD), Vercel, Azure Blob Storage' },
+    { label: 'Mobile:', text: 'React Native, Expo (iOS & Android)' },
+    { label: 'AI Tools:', text: 'GitHub Copilot, Cursor IDE, rapid prototyping' },
+  ],
+  projects: [
+    {
+      name: 'Snorlax UI',
+      badge: '17+ NPM packages',
+      description: 'NPM component ecosystem for AI-driven React interfaces: chain-of-thought, conversation, prompt-input, model-selector, reasoning, and more. Design system for AI-native applications.',
+      links: [
+        { label: 'Demo & Docs', url: 'https://snorlax-ui.netlify.app/' },
+        { label: 'NPM @sarthakb009', url: 'https://www.npmjs.com/~sarthakb009' },
+      ],
+    },
+  ],
+  experience: [
+    {
+      jobTitle: 'Software Engineer',
+      company: 'Kaizen Que',
+      location: 'Bangalore, India',
+      dates: '02/2025 – Present',
+      bullets: [
+        'Translated Figma designs into fully responsive, pixel-perfect UIs using React.js, Next.js, Tailwind CSS, and GSAP, ensuring seamless cross-device and cross-browser experiences.',
+        'Built modular, reusable, and scalable component libraries, improving development speed, design consistency, and long-term maintainability.',
+        'Developed high-conversion marketing and company websites with Next.js and GSAP animations, optimizing performance, layout, and UX to increase client engagement and lead conversion.',
+        'Optimized page load times, Core Web Vitals, and SEO performance, delivering fast, high-ranking web experiences aligned with modern web standards.',
+        'Integrated EmailJS to implement backend-free contact and feedback forms, enabling rapid deployment and reliable communication workflows.',
+        'Engineered a real-time chatbox system to improve customer support and user interaction with low latency and high reliability.',
+        'Implemented a Twilio-powered video calling system with secure, one-click joinable links for real-time patient–user communication.',
+        'Designed an intuitive video call interface featuring screen recording, mute/unmute, chat, camera toggle, and real-time collaboration tools.',
+        'Built video and audio recording features tailored for elderly users, allowing voice/video submissions instead of traditional forms—significantly improving accessibility and usability.',
+        'Integrated Azure Blob Storage for secure, scalable storage of large media files, including video and audio content.',
+        'Built and consumed RESTful APIs using Node.js, supporting dynamic data flows and real-time interactions across the application.',
+        'Implemented text-to-speech (TTS) accessibility features, enhancing usability for elderly and visually impaired users.',
+        'Delivered a complete, production-ready solution within one week, demonstrating strong problem-solving skills, rapid learning, and execution speed.',
+        'Wrote clean, maintainable, and future-proof code, enabling efficient team collaboration and scalable feature development.',
+      ],
+    },
+    {
+      jobTitle: 'Jr Software Engineer',
+      company: 'Navya Care',
+      location: 'Bangalore, India',
+      dates: '03/2023 – 02/2025',
+      bullets: [
+        "Created react-file-preview, a reusable npm module with preview/download capabilities for multiple file types, including enhanced support for CSV files.",
+        "Built a dynamic React + Redux dashboard using Material Table, featuring advanced search, pagination, and inline data manipulation, enabling flexible dashboard creation. Independently designed intuitive UI screens by referencing Dribbble, without support from a UI/UX designer, showcasing strong visual design sense and product thinking.",
+        "Implemented critical updates, including Google Login v2 migration, ESLint & Prettier integration, and resolution of legacy CSS, logging, and structural code issues.",
+        "Enhanced user experience with tools like a JSON Diff Viewer, a structured Questions Master Page, and a dynamic medical regimen UI for managing complex treatments.",
+        "Led the creation of multiple dashboards, including treatment management with full CRUD functionality, improving workflow and data visualization.",
+        "Strengthened platform security and UX by integrating reCAPTCHA, permission-based UI elements, and a feature to clone user profiles.",
+        "Designed and built custom components like ChipsSelector, and developed dashboards for cache management, notification scheduling (with timezone support), and organization/hospital assignment flows.",
+        "Upgraded UI frameworks, including Material UI, improved responsiveness with lazy loading, code splitting, and conditional rendering.",
+        "Modernized the codebase by converting from JavaScript to TypeScript, and from class-based to React functional components, ensuring reusability and a cleaner architecture.",
+        "Leveraged Next.js for improved routing, SSR, and performance, enhancing both SEO and load speed across key pages.",
+        "Rebuilt UI screens with pixel-perfect accuracy, matching original image-based references to ensure high-fidelity implementation.",
+      ],
+    },
+  ],
+  education: {
+    degree: "B.E. in Electronics Engineering",
+    institution: "Dr. D Y Patil's Ramrao Adik Institute Of Technology",
+    location: 'Navi Mumbai, India',
+  },
+};
